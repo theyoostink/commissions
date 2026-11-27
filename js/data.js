@@ -9432,10 +9432,34 @@ var data = {
 			title: "Hooters Lucina (DaymanDraws)",
 			artist: "DaymanDraws",
 			artist_url: "https://x.com/DaymanDraws",
-			art_url: "",
+			art_url: null,
 			desc: "This is a Hooters Lucina by DaymanDraws! Lucina is so pretty and so cute! I love Lucina's gentle smile as she stands to greet you with big mug of frothy beer and hot chicken wings! The tied up shirt is always a nice detail! I'm so glad I got the opportunity to commission this artist! They did a wonderful job!",
 			date_str: "November 2026",
 			tags: ["hooters"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/8bc4b0d813c5.png", "https://cdn.imgchest.com/files/4b860979df34.png"],
+			thumbnail: "https://cdn.imgchest.com/files/6f683ebe9cbc.png",
+			title: "Alexandra at the Thermae (Devilukez10)",
+			artist: "Devilukez10",
+			artist_url: "https://x.com/Devilukez10",
+			art_url: "https://x.com/Devilukez10/status/2125711123458802169",
+			desc: "This is a commission of Alexadra by Devilukez10! After fighting in the Lust Miasma, Alexandra invites you to a private room at the Dagsion thermae! The effects haven't completely worn off, so she's really looking forward to making love with you!",
+			date_str: "November 2026",
+			tags: ["nsfw", "other"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/f063db8873b1.jpg", "https://cdn.imgchest.com/files/ed922a915cb7.jpg"],
+			thumbnail: "https://cdn.imgchest.com/files/c88f28257063.jpg",
+			title: "Time Travel Threesome (ebinkuu18)",
+			artist: "ebinkuu18",
+			artist_url: "https://x.com/ebinkuu18",
+			art_url: "https://x.com/ebinkuu18/status/2125675992228487525",
+			desc: "This is a Robcina comic commission by ebinkuu! Masked Marth travels to the past to defeat Robin who is the vessel of the Fell Dragon Grima and murderer of her father! However, it turns out that Grima was already defeated and another version of her married Robin! It was a complete shock at first, but after a quick explanation, Masked Marth decides to join the couple for a threesome! Robin is extra excited to see two versions of his wife who are also so eager to milk out all of his cum! It's going to be a fun night!",
+			date_str: "November 2026",
+			tags: ["nsfw"],
 			hidden: false
 		},
 		{
